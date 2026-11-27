@@ -1,4 +1,4 @@
-# GooBayBG
+# GoodBayBG
 
 ## Сборка
 
